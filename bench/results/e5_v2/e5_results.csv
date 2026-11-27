@@ -1,0 +1,92 @@
+alg,test,expected,observed,result
+AES-128-GCM,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+AES-128-GCM,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+AES-128-GCM,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+AES-128-GCM,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+AES-128-GCM,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+AES-128-GCM,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS
+AES-256-GCM,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+AES-256-GCM,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+AES-256-GCM,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+AES-256-GCM,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+AES-256-GCM,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+AES-256-GCM,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS
+ChaCha20-Poly1305,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+ChaCha20-Poly1305,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+ChaCha20-Poly1305,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+ChaCha20-Poly1305,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS
+Ascon-AEAD128,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+Ascon-AEAD128,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+Ascon-AEAD128,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+Ascon-AEAD128,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS
+Xoodyak,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+Xoodyak,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Xoodyak,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Xoodyak,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+Xoodyak,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+Xoodyak,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS
+Schwaemm256-128,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+Schwaemm256-128,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Schwaemm256-128,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Schwaemm256-128,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+Schwaemm256-128,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-128,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS
+Schwaemm256-256,valid stream (control),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,1 bit changed in encrypted data,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,1 bit changed in header (associated data),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,1 bit changed in tag,complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,truncated packet (last byte removed),complete=1; auth=1; replay=0; short=0; wrong_stream=0,complete=1; auth=1; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,truncated below header size,complete=1; auth=0; replay=0; short=1; wrong_stream=0,complete=1; auth=0; replay=0; short=1; wrong_stream=0,PASS
+Schwaemm256-256,packet replayed (sent twice),complete=2; auth=0; replay=1; short=0; wrong_stream=0,complete=2; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Schwaemm256-256,never-seen packet older than the 64-packet window,complete=29; auth=0; replay=1; short=0; wrong_stream=0,complete=29; auth=0; replay=1; short=0; wrong_stream=0,PASS
+Schwaemm256-256,packets reordered inside the window (accepted),complete=2; auth=0; replay=0; short=0; wrong_stream=0,complete=2; auth=0; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,packet of stream 0 sent to stream 1,complete=0; auth=0; replay=0; short=0; wrong_stream=3,complete=0; auth=0; replay=0; short=0; wrong_stream=3,PASS
+Schwaemm256-256,stream 0 packet relabelled as stream 1,complete=0; auth=3; replay=0; short=0; wrong_stream=0,complete=0; auth=3; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,receiver uses a wrong key,complete=0; auth=6; replay=0; short=0; wrong_stream=0,complete=0; auth=6; replay=0; short=0; wrong_stream=0,PASS
+Schwaemm256-256,no nonce repeated over a 15 s session (7 streams),unique,unique,PASS

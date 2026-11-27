@@ -1,0 +1,10 @@
+date: Tue 24 Nov 2026 10:03:12 AM CET
+liboqs: tag 0.16.0, commit 5a1a854b0dc9f2141bdc771c555ee60c37950183
+cmake: cmake version 3.16.3
+gcc: gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0
+cmake command: cmake -S liboqs -B liboqs/build -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=Release -DOQS_BUILD_ONLY_LIB=ON -DCMAKE_INSTALL_PREFIX=/home/ouma/Documents/MyMasterThesis/AV-SecureBench/pq/liboqs-install
+python (venv-pq): Python 3.10.22
+liboqs-python: Version: 0.16.0.2
+cryptography: Version: 47.0.0
+system OpenSSL used by liboqs: OpenSSL 1.1.1f  31 Mar 2020
+OpenSSL bundled in cryptography: OpenSSL 4.0.0 14 Apr 2026

@@ -1,0 +1,2 @@
+stream,packets_received,rejected_auth,rejected_replay,rejected_short,rejected_wrong_stream,cpu_s,wall_s,cpu_util_pct,peak_rss_kb,rcvbuf_bytes
+LIDAR_TOP,145107,0,0,0,0,6.231,18.043,34.53,33336,134217728

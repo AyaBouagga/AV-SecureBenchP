@@ -1,0 +1,2 @@
+stream,packets_received,rejected_auth,rejected_replay,rejected_short,rejected_wrong_stream,cpu_s,wall_s,cpu_util_pct,peak_rss_kb,rcvbuf_bytes
+CAM_BACK_LEFT,17192,0,0,0,0,0.900,17.917,5.03,22796,134217728

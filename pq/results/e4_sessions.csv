@@ -1,0 +1,5 @@
+configuration,receiver_compute_us,sender_compute_us,critical_path_us,bytes_exchanged,messages,udp_packets
+Classical: X25519 + Ed25519,419.4,419.4,419.4,192,2,2
+Classical: X25519 + ECDSA P-256,381.4,381.4,381.4,208,2,2
+Post-quantum: ML-KEM-768 + ML-DSA-65,369.0,344.4,713.4,8890,2,7
+Post-quantum: HQC-3 + ML-DSA-65,35699.5,17923.5,53623.0,20110,2,15

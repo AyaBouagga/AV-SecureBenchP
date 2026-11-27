@@ -1,0 +1,18 @@
+Ascon-AEAD128 (NIST SP 800-232) - official ascon-c reference implementation
+Source: https://github.com/ascon/ascon-c.git  (variant: crypto_aead/asconaead128/ref)
+
+ascon-c commit (git -C ascon/ascon-c log -1 --format="%H %cd"):
+446347f21b209f3921c65ece70027c366cbe1693 Wed Jan 28 17:01:03 2026 +0100
+
+Compiler (gcc --version | head -1):
+gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0
+
+Build command (run from /home/ouma/Documents/MyMasterThesis/AV-SecureBench):
+gcc -O3 -march=native -fPIC -shared \
+  -I ascon/ascon-c/crypto_aead/asconaead128/ref -I ascon/ascon-c/tests \
+  ascon/ascon-c/crypto_aead/asconaead128/ref/*.c \
+  -o ascon/libascon_aead128.so
+
+Exported symbols (nm -D ascon/libascon_aead128.so | grep crypto_aead):
+0000000000003790 T crypto_aead_decrypt
+0000000000001100 T crypto_aead_encrypt

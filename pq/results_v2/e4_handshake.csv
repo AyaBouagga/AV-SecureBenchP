@@ -1,0 +1,5 @@
+configuration,runs,receiver_us_median,sender_us_median,step1_us_median,step2_us_median,step3_us_median,critical_path_us_median,critical_path_us_p95,critical_path_us_p99,bytes_exchanged,udp_packets
+X25519 + Ed25519,1000,444.1,437.8,,,,444.6,456.6,479.1,192,2
+X25519 + ECDSA P-256,1000,418.2,409.9,,,,418.4,428.5,456.7,208,2
+ML-KEM-768 + ML-DSA-65,1000,395.3,382.2,198.7,382.2,195.6,804.2,1107.4,1303.0,8890,7
+HQC-3 + ML-DSA-65,100,35776.6,18024.1,9002.2,18024.1,26766.8,53824.6,54220.3,54897.8,20110,15

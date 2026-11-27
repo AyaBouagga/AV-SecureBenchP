@@ -1,0 +1,27 @@
+liboqs-python faulthandler is disabled
+X25519       keygen       median      59.77 us   p99      64.58 us
+X25519       shared       median      55.78 us   p99      88.16 us
+ML-KEM-768   keygen       median      37.14 us   p99      65.99 us
+ML-KEM-768   encaps       median      42.09 us   p99      72.91 us
+ML-KEM-768   decaps       median      29.63 us   p99      46.77 us
+HQC-3        keygen       median    8838.95 us   p99    9739.01 us
+HQC-3        encaps       median   17621.22 us   p99   17933.08 us
+HQC-3        decaps       median   26558.29 us   p99   26944.12 us
+Ed25519      keygen       median      59.17 us   p99      76.21 us
+Ed25519      sign         median      55.59 us   p99      66.89 us
+Ed25519      verify       median     174.76 us   p99     194.26 us
+ECDSA P-256  keygen       median      36.13 us   p99      85.53 us
+ECDSA P-256  sign         median      50.43 us   p99      57.50 us
+ECDSA P-256  verify       median     141.93 us   p99     162.80 us
+ML-DSA-65    keygen       median      87.10 us   p99     103.23 us
+ML-DSA-65    sign         median     155.97 us   p99     538.53 us
+ML-DSA-65    verify       median      72.84 us   p99      84.57 us
+HKDF-SHA256  7 keys       median      73.46 us   p99      93.05 us
+
+Classical: X25519 + Ed25519              critical path     419.4 us      192 bytes     2 packets
+Classical: X25519 + ECDSA P-256          critical path     381.4 us      208 bytes     2 packets
+Post-quantum: ML-KEM-768 + ML-DSA-65     critical path     713.4 us     8890 bytes     7 packets
+Post-quantum: HQC-3 + ML-DSA-65          critical path   53623.0 us    20110 bytes    15 packets
+
+sizes (bytes): {'X25519': {'public': 32}, 'ML-KEM-768': {'public': 1184, 'ciphertext': 1088}, 'HQC-3': {'public': 4514, 'ciphertext': 8978}, 'Ed25519': {'public': 32, 'signature': 64}, 'ECDSA P-256': {'public': 65, 'signature': 72}, 'ML-DSA-65': {'public': 1952, 'signature': 3309}}
+done -> /home/ouma/Documents/MyMasterThesis/AV-SecureBench/pq/results

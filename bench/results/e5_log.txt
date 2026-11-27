@@ -1,0 +1,56 @@
+AES-128-GCM        valid stream (control)                               PASS
+AES-128-GCM        1 bit changed in encrypted data                      PASS
+AES-128-GCM        1 bit changed in header (associated data)            PASS
+AES-128-GCM        1 bit changed in tag                                 PASS
+AES-128-GCM        truncated packet (last byte removed)                 PASS
+AES-128-GCM        truncated below header size                          PASS
+AES-128-GCM        packet replayed (sent twice)                         PASS
+AES-128-GCM        never-seen packet older than the 64-packet window    PASS
+AES-128-GCM        packets reordered inside the window (accepted)       PASS
+AES-128-GCM        packet of stream 0 sent to stream 1                  PASS
+AES-128-GCM        stream 0 packet relabelled as stream 1               PASS
+AES-128-GCM        receiver uses a wrong key                            PASS
+AES-128-GCM        no nonce repeated over a 15 s session                PASS
+AES-256-GCM        valid stream (control)                               PASS
+AES-256-GCM        1 bit changed in encrypted data                      PASS
+AES-256-GCM        1 bit changed in header (associated data)            PASS
+AES-256-GCM        1 bit changed in tag                                 PASS
+AES-256-GCM        truncated packet (last byte removed)                 PASS
+AES-256-GCM        truncated below header size                          PASS
+AES-256-GCM        packet replayed (sent twice)                         PASS
+AES-256-GCM        never-seen packet older than the 64-packet window    PASS
+AES-256-GCM        packets reordered inside the window (accepted)       PASS
+AES-256-GCM        packet of stream 0 sent to stream 1                  PASS
+AES-256-GCM        stream 0 packet relabelled as stream 1               PASS
+AES-256-GCM        receiver uses a wrong key                            PASS
+AES-256-GCM        no nonce repeated over a 15 s session                PASS
+ChaCha20-Poly1305  valid stream (control)                               PASS
+ChaCha20-Poly1305  1 bit changed in encrypted data                      PASS
+ChaCha20-Poly1305  1 bit changed in header (associated data)            PASS
+ChaCha20-Poly1305  1 bit changed in tag                                 PASS
+ChaCha20-Poly1305  truncated packet (last byte removed)                 PASS
+ChaCha20-Poly1305  truncated below header size                          PASS
+ChaCha20-Poly1305  packet replayed (sent twice)                         PASS
+ChaCha20-Poly1305  never-seen packet older than the 64-packet window    PASS
+ChaCha20-Poly1305  packets reordered inside the window (accepted)       PASS
+ChaCha20-Poly1305  packet of stream 0 sent to stream 1                  PASS
+ChaCha20-Poly1305  stream 0 packet relabelled as stream 1               PASS
+ChaCha20-Poly1305  receiver uses a wrong key                            PASS
+ChaCha20-Poly1305  no nonce repeated over a 15 s session                PASS
+Ascon-AEAD128      valid stream (control)                               PASS
+Ascon-AEAD128      1 bit changed in encrypted data                      PASS
+Ascon-AEAD128      1 bit changed in header (associated data)            PASS
+Ascon-AEAD128      1 bit changed in tag                                 PASS
+Ascon-AEAD128      truncated packet (last byte removed)                 PASS
+Ascon-AEAD128      truncated below header size                          PASS
+Ascon-AEAD128      packet replayed (sent twice)                         PASS
+Ascon-AEAD128      never-seen packet older than the 64-packet window    PASS
+Ascon-AEAD128      packets reordered inside the window (accepted)       PASS
+Ascon-AEAD128      packet of stream 0 sent to stream 1                  PASS
+Ascon-AEAD128      stream 0 packet relabelled as stream 1               PASS
+Ascon-AEAD128      receiver uses a wrong key                            PASS
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+Ascon-AEAD128      no nonce repeated over a 15 s session                PASS
+
+52/52 tests passed -> /home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/results/e5/e5_results.csv

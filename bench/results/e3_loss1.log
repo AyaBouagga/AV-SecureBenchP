@@ -1,0 +1,475 @@
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+recording n008-2018-08-01-15-16-36-0400, 15.0 s, frames: CAM_FRONT=177, CAM_FRONT_LEFT=178, CAM_FRONT_RIGHT=179, CAM_BACK=176, CAM_BACK_LEFT=177, CAM_BACK_RIGHT=180, LIDAR_TOP=301
+rep 1  none                exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 1  AES-128-GCM         exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 1  AES-256-GCM         exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 1  ChaCha20-Poly1305   exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 1  Ascon-AEAD128       exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 2  none                exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 2  AES-128-GCM         exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 2  AES-256-GCM         exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 2  ChaCha20-Poly1305   exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 2  Ascon-AEAD128       exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 3  none                exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 3  AES-128-GCM         exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 3  AES-256-GCM         exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 3  ChaCha20-Poly1305   exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+rep 3  Ascon-AEAD128       exit codes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/e2_common.py:10: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+AES-128-GCM        CAM_FRONT        complete  41.62%  lat p50    6.748 p99    8.836 ms  miss 58.38%  protect p99   3.669 ms
+AES-128-GCM        CAM_FRONT_LEFT   complete  28.65%  lat p50    7.978 p99   10.380 ms  miss 71.35%  protect p99   4.648 ms
+AES-128-GCM        CAM_FRONT_RIGHT  complete  35.01%  lat p50    4.682 p99    8.527 ms  miss 64.99%  protect p99   3.707 ms
+AES-128-GCM        CAM_BACK         complete  45.64%  lat p50    3.581 p99    6.965 ms  miss 54.36%  protect p99   3.033 ms
+AES-128-GCM        CAM_BACK_LEFT    complete  41.24%  lat p50    5.113 p99    8.759 ms  miss 58.76%  protect p99   3.719 ms
+AES-128-GCM        CAM_BACK_RIGHT   complete  38.52%  lat p50    4.056 p99    8.055 ms  miss 61.48%  protect p99   3.589 ms
+AES-128-GCM        LIDAR_TOP        complete   0.33%  lat p50   22.668 p99   26.584 ms  miss 99.67%  protect p99  14.321 ms
+AES-256-GCM        CAM_FRONT        complete  37.48%  lat p50    6.673 p99    8.819 ms  miss 62.52%  protect p99   3.817 ms
+AES-256-GCM        CAM_FRONT_LEFT   complete  31.09%  lat p50    8.252 p99   10.697 ms  miss 68.91%  protect p99   4.610 ms
+AES-256-GCM        CAM_FRONT_RIGHT  complete  36.87%  lat p50    4.679 p99    8.506 ms  miss 63.13%  protect p99   3.840 ms
+AES-256-GCM        CAM_BACK         complete  46.02%  lat p50    3.765 p99    6.882 ms  miss 53.98%  protect p99   3.091 ms
+AES-256-GCM        CAM_BACK_LEFT    complete  35.59%  lat p50    5.744 p99    9.748 ms  miss 64.41%  protect p99   3.809 ms
+AES-256-GCM        CAM_BACK_RIGHT   complete  38.52%  lat p50    4.197 p99    8.174 ms  miss 61.48%  protect p99   3.685 ms
+AES-256-GCM        LIDAR_TOP        complete   0.44%  lat p50   25.147 p99   27.923 ms  miss 99.56%  protect p99  30.358 ms
+Ascon-AEAD128      CAM_FRONT        complete  38.04%  lat p50    7.884 p99   10.652 ms  miss 61.96%  protect p99   5.895 ms
+Ascon-AEAD128      CAM_FRONT_LEFT   complete  31.84%  lat p50    9.379 p99   13.734 ms  miss 68.16%  protect p99   7.529 ms
+Ascon-AEAD128      CAM_FRONT_RIGHT  complete  40.60%  lat p50    7.417 p99   11.087 ms  miss 59.40%  protect p99   6.113 ms
+Ascon-AEAD128      CAM_BACK         complete  45.08%  lat p50    4.751 p99    8.842 ms  miss 54.92%  protect p99   5.026 ms
+Ascon-AEAD128      CAM_BACK_LEFT    complete  38.23%  lat p50    6.701 p99   10.922 ms  miss 61.77%  protect p99   6.142 ms
+Ascon-AEAD128      CAM_BACK_RIGHT   complete  36.85%  lat p50    5.701 p99   10.040 ms  miss 63.15%  protect p99   5.821 ms
+Ascon-AEAD128      LIDAR_TOP        complete   0.33%  lat p50   27.433 p99   29.754 ms  miss 99.67%  protect p99  23.791 ms
+ChaCha20-Poly1305  CAM_FRONT        complete  38.98%  lat p50    6.989 p99    8.880 ms  miss 61.02%  protect p99   3.982 ms
+ChaCha20-Poly1305  CAM_FRONT_LEFT   complete  28.84%  lat p50    8.403 p99   18.512 ms  miss 71.16%  protect p99   6.691 ms
+ChaCha20-Poly1305  CAM_FRONT_RIGHT  complete  39.29%  lat p50    5.140 p99    8.877 ms  miss 60.71%  protect p99   4.300 ms
+ChaCha20-Poly1305  CAM_BACK         complete  41.67%  lat p50    3.911 p99    7.221 ms  miss 58.33%  protect p99   3.347 ms
+ChaCha20-Poly1305  CAM_BACK_LEFT    complete  35.22%  lat p50    5.275 p99    9.223 ms  miss 64.78%  protect p99   4.264 ms
+ChaCha20-Poly1305  CAM_BACK_RIGHT   complete  36.85%  lat p50    4.176 p99    8.515 ms  miss 63.15%  protect p99   4.123 ms
+ChaCha20-Poly1305  LIDAR_TOP        complete   0.66%  lat p50   25.206 p99   30.376 ms  miss 99.34%  protect p99  16.301 ms
+none               CAM_FRONT        complete  39.17%  lat p50    2.202 p99    3.828 ms  miss 60.83%  protect p99   0.170 ms
+none               CAM_FRONT_LEFT   complete  30.34%  lat p50    3.976 p99    5.847 ms  miss 69.66%  protect p99   0.241 ms
+none               CAM_FRONT_RIGHT  complete  38.55%  lat p50    2.221 p99    4.012 ms  miss 61.45%  protect p99   0.169 ms
+none               CAM_BACK         complete  44.70%  lat p50    1.958 p99    3.667 ms  miss 55.30%  protect p99   0.136 ms
+none               CAM_BACK_LEFT    complete  33.90%  lat p50    2.735 p99    8.402 ms  miss 66.10%  protect p99   0.222 ms
+none               CAM_BACK_RIGHT   complete  40.19%  lat p50    2.084 p99    3.804 ms  miss 59.81%  protect p99   0.162 ms
+none               LIDAR_TOP        complete   1.11%  lat p50    9.673 p99   11.131 ms  miss 98.89%  protect p99   0.739 ms
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305

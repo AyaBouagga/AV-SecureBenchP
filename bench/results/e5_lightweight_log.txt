@@ -1,0 +1,43 @@
+Xoodyak            valid stream (control)                               PASS
+Xoodyak            1 bit changed in encrypted data                      PASS
+Xoodyak            1 bit changed in header (associated data)            PASS
+Xoodyak            1 bit changed in tag                                 PASS
+Xoodyak            truncated packet (last byte removed)                 PASS
+Xoodyak            truncated below header size                          PASS
+Xoodyak            packet replayed (sent twice)                         PASS
+Xoodyak            never-seen packet older than the 64-packet window    PASS
+Xoodyak            packets reordered inside the window (accepted)       PASS
+Xoodyak            packet of stream 0 sent to stream 1                  PASS
+Xoodyak            stream 0 packet relabelled as stream 1               PASS
+Xoodyak            receiver uses a wrong key                            PASS
+Xoodyak            no nonce repeated over a 15 s session                PASS
+Schwaemm256-128    valid stream (control)                               PASS
+Schwaemm256-128    1 bit changed in encrypted data                      PASS
+Schwaemm256-128    1 bit changed in header (associated data)            PASS
+Schwaemm256-128    1 bit changed in tag                                 PASS
+Schwaemm256-128    truncated packet (last byte removed)                 PASS
+Schwaemm256-128    truncated below header size                          PASS
+Schwaemm256-128    packet replayed (sent twice)                         PASS
+Schwaemm256-128    never-seen packet older than the 64-packet window    PASS
+Schwaemm256-128    packets reordered inside the window (accepted)       PASS
+Schwaemm256-128    packet of stream 0 sent to stream 1                  PASS
+Schwaemm256-128    stream 0 packet relabelled as stream 1               PASS
+Schwaemm256-128    receiver uses a wrong key                            PASS
+Schwaemm256-128    no nonce repeated over a 15 s session                PASS
+Schwaemm256-256    valid stream (control)                               PASS
+Schwaemm256-256    1 bit changed in encrypted data                      PASS
+Schwaemm256-256    1 bit changed in header (associated data)            PASS
+Schwaemm256-256    1 bit changed in tag                                 PASS
+Schwaemm256-256    truncated packet (last byte removed)                 PASS
+Schwaemm256-256    truncated below header size                          PASS
+Schwaemm256-256    packet replayed (sent twice)                         PASS
+Schwaemm256-256    never-seen packet older than the 64-packet window    PASS
+Schwaemm256-256    packets reordered inside the window (accepted)       PASS
+Schwaemm256-256    packet of stream 0 sent to stream 1                  PASS
+Schwaemm256-256    stream 0 packet relabelled as stream 1               PASS
+Schwaemm256-256    receiver uses a wrong key                            PASS
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+Schwaemm256-256    no nonce repeated over a 15 s session                PASS
+
+39/39 tests passed -> results/e5_lightweight/e5_results.csv

@@ -1,0 +1,123 @@
+AES-128-GCM               0 B  enc       2768.4 ns  dec       2786.7 ns
+AES-128-GCM              16 B  enc       2822.3 ns  dec       2893.5 ns
+AES-128-GCM              64 B  enc       2911.0 ns  dec       2921.9 ns
+AES-128-GCM             256 B  enc       2914.5 ns  dec       3040.1 ns
+AES-128-GCM            1024 B  enc       3333.8 ns  dec       3359.0 ns
+AES-128-GCM            4096 B  enc       4186.5 ns  dec       4221.8 ns
+AES-128-GCM           16384 B  enc       8107.2 ns  dec       7986.6 ns
+AES-128-GCM           65536 B  enc      22576.7 ns  dec      22495.2 ns
+AES-128-GCM          149639 B  enc      48247.1 ns  dec      47889.5 ns
+AES-128-GCM          262144 B  enc      81693.6 ns  dec      81042.8 ns
+AES-128-GCM          694400 B  enc     210636.3 ns  dec     209151.6 ns
+AES-128-GCM         1048576 B  enc     315555.5 ns  dec     316531.0 ns
+AES-128-GCM         6291456 B  enc    2085098.0 ns  dec    2057335.5 ns
+AES-256-GCM               0 B  enc       2794.4 ns  dec       2769.9 ns
+AES-256-GCM              16 B  enc       2863.4 ns  dec       2868.9 ns
+AES-256-GCM              64 B  enc       2907.7 ns  dec       2910.1 ns
+AES-256-GCM             256 B  enc       3015.9 ns  dec       2991.8 ns
+AES-256-GCM            1024 B  enc       3471.5 ns  dec       3386.6 ns
+AES-256-GCM            4096 B  enc       4572.9 ns  dec       4629.6 ns
+AES-256-GCM           16384 B  enc       9720.6 ns  dec       9697.1 ns
+AES-256-GCM           65536 B  enc      29161.1 ns  dec      29106.1 ns
+AES-256-GCM          149639 B  enc      63261.5 ns  dec      63024.9 ns
+AES-256-GCM          262144 B  enc     109139.1 ns  dec     109016.4 ns
+AES-256-GCM          694400 B  enc     281529.8 ns  dec     281515.9 ns
+AES-256-GCM         1048576 B  enc     419719.8 ns  dec     419668.5 ns
+AES-256-GCM         6291456 B  enc    2663325.0 ns  dec    2662598.0 ns
+ChaCha20-Poly1305         0 B  enc       3021.4 ns  dec       3062.5 ns
+ChaCha20-Poly1305        16 B  enc       3157.5 ns  dec       3173.6 ns
+ChaCha20-Poly1305        64 B  enc       3204.8 ns  dec       3216.2 ns
+ChaCha20-Poly1305       256 B  enc       3462.9 ns  dec       3478.9 ns
+ChaCha20-Poly1305      1024 B  enc       3954.8 ns  dec       3990.8 ns
+ChaCha20-Poly1305      4096 B  enc       6191.3 ns  dec       6219.1 ns
+ChaCha20-Poly1305     16384 B  enc      15274.5 ns  dec      15438.9 ns
+ChaCha20-Poly1305     65536 B  enc      50929.6 ns  dec      51085.9 ns
+ChaCha20-Poly1305    149639 B  enc     112675.2 ns  dec     113006.6 ns
+ChaCha20-Poly1305    262144 B  enc     197336.9 ns  dec     198549.2 ns
+ChaCha20-Poly1305    694400 B  enc     516103.2 ns  dec     513265.8 ns
+ChaCha20-Poly1305   1048576 B  enc     766347.0 ns  dec     783088.0 ns
+ChaCha20-Poly1305   6291456 B  enc    4866407.5 ns  dec    4973189.5 ns
+Ascon-AEAD128             0 B  enc       3969.7 ns  dec       3913.3 ns
+Ascon-AEAD128            16 B  enc       4004.3 ns  dec       3985.7 ns
+Ascon-AEAD128            64 B  enc       4219.1 ns  dec       4164.3 ns
+Ascon-AEAD128           256 B  enc       4857.7 ns  dec       4799.0 ns
+Ascon-AEAD128          1024 B  enc       7578.8 ns  dec       7463.0 ns
+Ascon-AEAD128          4096 B  enc      17671.9 ns  dec      17391.4 ns
+Ascon-AEAD128         16384 B  enc      58259.4 ns  dec      57266.0 ns
+Ascon-AEAD128         65536 B  enc     219812.8 ns  dec     215650.9 ns
+Ascon-AEAD128        149639 B  enc     496804.0 ns  dec     487114.5 ns
+Ascon-AEAD128        262144 B  enc     864138.0 ns  dec     849498.0 ns
+Ascon-AEAD128        694400 B  enc    2277965.0 ns  dec    2242997.0 ns
+Ascon-AEAD128       1048576 B  enc    3430886.5 ns  dec    3384147.0 ns
+Ascon-AEAD128       6291456 B  enc   20765304.5 ns  dec   20467598.5 ns
+Xoodyak                   0 B  enc       4443.6 ns  dec       4344.8 ns
+Xoodyak                  16 B  enc       4479.0 ns  dec       4406.3 ns
+Xoodyak                  64 B  enc       4760.7 ns  dec       4703.5 ns
+Xoodyak                 256 B  enc       6043.9 ns  dec       5949.7 ns
+Xoodyak                1024 B  enc      10999.1 ns  dec      10938.7 ns
+Xoodyak                4096 B  enc      30106.1 ns  dec      30351.1 ns
+Xoodyak               16384 B  enc     106817.9 ns  dec     107825.9 ns
+Xoodyak               65536 B  enc     413467.1 ns  dec     417070.9 ns
+Xoodyak              149639 B  enc     938908.2 ns  dec     946920.5 ns
+Xoodyak              262144 B  enc    1645289.0 ns  dec    1660866.5 ns
+Xoodyak              694400 B  enc    4332172.5 ns  dec    4374598.0 ns
+Xoodyak             1048576 B  enc    6566698.0 ns  dec    6630054.0 ns
+Xoodyak             6291456 B  enc   39472779.0 ns  dec   39828246.0 ns
+Schwaemm256-128           0 B  enc       4502.4 ns  dec       4443.9 ns
+Schwaemm256-128          16 B  enc       4905.5 ns  dec       4797.0 ns
+Schwaemm256-128          64 B  enc       5102.1 ns  dec       5020.8 ns
+Schwaemm256-128         256 B  enc       6627.9 ns  dec       6474.5 ns
+Schwaemm256-128        1024 B  enc      12500.7 ns  dec      12356.0 ns
+Schwaemm256-128        4096 B  enc      35252.8 ns  dec      35120.9 ns
+Schwaemm256-128       16384 B  enc     125971.3 ns  dec     125479.1 ns
+Schwaemm256-128       65536 B  enc     488187.8 ns  dec     487788.1 ns
+Schwaemm256-128      149639 B  enc    1108383.5 ns  dec    1107537.5 ns
+Schwaemm256-128      262144 B  enc    1935860.0 ns  dec    1933841.5 ns
+Schwaemm256-128      694400 B  enc    5116200.0 ns  dec    5112816.0 ns
+Schwaemm256-128     1048576 B  enc    7723642.0 ns  dec    7728633.0 ns
+Schwaemm256-128     6291456 B  enc   46565946.5 ns  dec   46439367.0 ns
+Schwaemm256-256           0 B  enc       4713.3 ns  dec       4660.5 ns
+Schwaemm256-256          16 B  enc       5264.3 ns  dec       5287.4 ns
+Schwaemm256-256          64 B  enc       5588.5 ns  dec       5593.3 ns
+Schwaemm256-256         256 B  enc       7695.9 ns  dec       7633.5 ns
+Schwaemm256-256        1024 B  enc      15891.7 ns  dec      15880.1 ns
+Schwaemm256-256        4096 B  enc      47843.9 ns  dec      48105.0 ns
+Schwaemm256-256       16384 B  enc     175267.9 ns  dec     176409.8 ns
+Schwaemm256-256       65536 B  enc     683947.2 ns  dec     687711.0 ns
+Schwaemm256-256      149639 B  enc    1555377.5 ns  dec    1564496.5 ns
+Schwaemm256-256      262144 B  enc    2730972.5 ns  dec    2740539.5 ns
+Schwaemm256-256      694400 B  enc    7237773.5 ns  dec    7248289.5 ns
+Schwaemm256-256     1048576 B  enc   10926781.5 ns  dec   10941456.5 ns
+Schwaemm256-256     6291456 B  enc   65703157.5 ns  dec   65726738.0 ns
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+/home/ouma/Documents/MyMasterThesis/AV-SecureBench/bench/aead_iface.py:19: CryptographyDeprecationWarning: Python 3.8 is no longer supported by the Python core team and support for it is deprecated in cryptography. The next release of cryptography will remove support for Python 3.8.
+  from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+measuring peak memory and code size ...
+done -> results/

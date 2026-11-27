@@ -1,0 +1,127 @@
+algorithm,check,result
+ChaCha20-Poly1305,"RFC 8439 2.8.2 vector (ciphertext + tag, and decrypt)",PASS
+AES-128-GCM,"GCM test case 4 (ciphertext + tag, and decrypt)",PASS
+AES-256-GCM,"GCM test case 16 (ciphertext + tag, and decrypt)",PASS
+AES-128-GCM,round trip 0 B,PASS
+AES-128-GCM,round trip 1 B,PASS
+AES-128-GCM,round trip 15 B,PASS
+AES-128-GCM,round trip 16 B,PASS
+AES-128-GCM,round trip 17 B,PASS
+AES-128-GCM,round trip 64 B,PASS
+AES-128-GCM,round trip 1428 B,PASS
+AES-128-GCM,round trip 1412 B,PASS
+AES-128-GCM,round trip 65536 B,PASS
+AES-128-GCM,round trip 1048576 B,PASS
+AES-128-GCM,round trip 6291456 B,PASS
+AES-128-GCM,reject: bit flip in ciphertext,PASS
+AES-128-GCM,reject: bit flip in tag,PASS
+AES-128-GCM,reject: bit flip in header (AD),PASS
+AES-128-GCM,reject: truncated packet,PASS
+AES-128-GCM,reject: wrong nonce,PASS
+AES-128-GCM,reject: wrong key,PASS
+AES-256-GCM,round trip 0 B,PASS
+AES-256-GCM,round trip 1 B,PASS
+AES-256-GCM,round trip 15 B,PASS
+AES-256-GCM,round trip 16 B,PASS
+AES-256-GCM,round trip 17 B,PASS
+AES-256-GCM,round trip 64 B,PASS
+AES-256-GCM,round trip 1428 B,PASS
+AES-256-GCM,round trip 1412 B,PASS
+AES-256-GCM,round trip 65536 B,PASS
+AES-256-GCM,round trip 1048576 B,PASS
+AES-256-GCM,round trip 6291456 B,PASS
+AES-256-GCM,reject: bit flip in ciphertext,PASS
+AES-256-GCM,reject: bit flip in tag,PASS
+AES-256-GCM,reject: bit flip in header (AD),PASS
+AES-256-GCM,reject: truncated packet,PASS
+AES-256-GCM,reject: wrong nonce,PASS
+AES-256-GCM,reject: wrong key,PASS
+ChaCha20-Poly1305,round trip 0 B,PASS
+ChaCha20-Poly1305,round trip 1 B,PASS
+ChaCha20-Poly1305,round trip 15 B,PASS
+ChaCha20-Poly1305,round trip 16 B,PASS
+ChaCha20-Poly1305,round trip 17 B,PASS
+ChaCha20-Poly1305,round trip 64 B,PASS
+ChaCha20-Poly1305,round trip 1428 B,PASS
+ChaCha20-Poly1305,round trip 1412 B,PASS
+ChaCha20-Poly1305,round trip 65536 B,PASS
+ChaCha20-Poly1305,round trip 1048576 B,PASS
+ChaCha20-Poly1305,round trip 6291456 B,PASS
+ChaCha20-Poly1305,reject: bit flip in ciphertext,PASS
+ChaCha20-Poly1305,reject: bit flip in tag,PASS
+ChaCha20-Poly1305,reject: bit flip in header (AD),PASS
+ChaCha20-Poly1305,reject: truncated packet,PASS
+ChaCha20-Poly1305,reject: wrong nonce,PASS
+ChaCha20-Poly1305,reject: wrong key,PASS
+Ascon-AEAD128,round trip 0 B,PASS
+Ascon-AEAD128,round trip 1 B,PASS
+Ascon-AEAD128,round trip 15 B,PASS
+Ascon-AEAD128,round trip 16 B,PASS
+Ascon-AEAD128,round trip 17 B,PASS
+Ascon-AEAD128,round trip 64 B,PASS
+Ascon-AEAD128,round trip 1428 B,PASS
+Ascon-AEAD128,round trip 1412 B,PASS
+Ascon-AEAD128,round trip 65536 B,PASS
+Ascon-AEAD128,round trip 1048576 B,PASS
+Ascon-AEAD128,round trip 6291456 B,PASS
+Ascon-AEAD128,reject: bit flip in ciphertext,PASS
+Ascon-AEAD128,reject: bit flip in tag,PASS
+Ascon-AEAD128,reject: bit flip in header (AD),PASS
+Ascon-AEAD128,reject: truncated packet,PASS
+Ascon-AEAD128,reject: wrong nonce,PASS
+Ascon-AEAD128,reject: wrong key,PASS
+Xoodyak,round trip 0 B,PASS
+Xoodyak,round trip 1 B,PASS
+Xoodyak,round trip 15 B,PASS
+Xoodyak,round trip 16 B,PASS
+Xoodyak,round trip 17 B,PASS
+Xoodyak,round trip 64 B,PASS
+Xoodyak,round trip 1428 B,PASS
+Xoodyak,round trip 1412 B,PASS
+Xoodyak,round trip 65536 B,PASS
+Xoodyak,round trip 1048576 B,PASS
+Xoodyak,round trip 6291456 B,PASS
+Xoodyak,reject: bit flip in ciphertext,PASS
+Xoodyak,reject: bit flip in tag,PASS
+Xoodyak,reject: bit flip in header (AD),PASS
+Xoodyak,reject: truncated packet,PASS
+Xoodyak,reject: wrong nonce,PASS
+Xoodyak,reject: wrong key,PASS
+Schwaemm256-128,round trip 0 B,PASS
+Schwaemm256-128,round trip 1 B,PASS
+Schwaemm256-128,round trip 15 B,PASS
+Schwaemm256-128,round trip 16 B,PASS
+Schwaemm256-128,round trip 17 B,PASS
+Schwaemm256-128,round trip 64 B,PASS
+Schwaemm256-128,round trip 1428 B,PASS
+Schwaemm256-128,round trip 1412 B,PASS
+Schwaemm256-128,round trip 65536 B,PASS
+Schwaemm256-128,round trip 1048576 B,PASS
+Schwaemm256-128,round trip 6291456 B,PASS
+Schwaemm256-128,reject: bit flip in ciphertext,PASS
+Schwaemm256-128,reject: bit flip in tag,PASS
+Schwaemm256-128,reject: bit flip in header (AD),PASS
+Schwaemm256-128,reject: truncated packet,PASS
+Schwaemm256-128,reject: wrong nonce,PASS
+Schwaemm256-128,reject: wrong key,PASS
+Schwaemm256-256,round trip 0 B,PASS
+Schwaemm256-256,round trip 1 B,PASS
+Schwaemm256-256,round trip 15 B,PASS
+Schwaemm256-256,round trip 16 B,PASS
+Schwaemm256-256,round trip 17 B,PASS
+Schwaemm256-256,round trip 64 B,PASS
+Schwaemm256-256,round trip 1428 B,PASS
+Schwaemm256-256,round trip 1412 B,PASS
+Schwaemm256-256,round trip 65536 B,PASS
+Schwaemm256-256,round trip 1048576 B,PASS
+Schwaemm256-256,round trip 6291456 B,PASS
+Schwaemm256-256,reject: bit flip in ciphertext,PASS
+Schwaemm256-256,reject: bit flip in tag,PASS
+Schwaemm256-256,reject: bit flip in header (AD),PASS
+Schwaemm256-256,reject: truncated packet,PASS
+Schwaemm256-256,reject: wrong nonce,PASS
+Schwaemm256-256,reject: wrong key,PASS
+Ascon-AEAD128,"official KAT LWC_AEAD_KAT_128_128.txt (1089 vectors, 0 failed)",PASS
+Xoodyak,"official KAT LWC_AEAD_KAT_128_128.txt (1089 vectors, 0 failed)",PASS
+Schwaemm256-128,"official KAT LWC_AEAD_KAT_128_256.txt (1089 vectors, 0 failed)",PASS
+Schwaemm256-256,"official KAT LWC_AEAD_KAT_256_256.txt (1089 vectors, 0 failed)",PASS

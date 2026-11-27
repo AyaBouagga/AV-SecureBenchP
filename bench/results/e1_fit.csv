@@ -1,0 +1,15 @@
+alg,source,op,intercept_a_ns,slope_b_ns_per_byte,call_cost_0B_ns
+AES-128-GCM,cryptography,enc,2891.2,0.3061,2768.4
+AES-128-GCM,cryptography,dec,2947.2,0.3034,2786.7
+AES-256-GCM,cryptography,enc,2917.2,0.4060,2794.4
+AES-256-GCM,cryptography,dec,2904.9,0.4057,2769.9
+ChaCha20-Poly1305,cryptography,enc,3186.3,0.7395,3021.4
+ChaCha20-Poly1305,cryptography,dec,3202.0,0.7458,3062.5
+Ascon-AEAD128,ctypes,enc,4011.8,3.2967,3969.7
+Ascon-AEAD128,ctypes,dec,3973.0,3.2411,3913.3
+Xoodyak,ctypes,enc,4398.8,6.2630,4443.6
+Xoodyak,ctypes,dec,4319.6,6.3217,4344.8
+Schwaemm256-128,ctypes,enc,4730.9,7.3923,4502.4
+Schwaemm256-128,ctypes,dec,4622.1,7.3819,4443.9
+Schwaemm256-256,ctypes,enc,5028.1,10.4124,4713.3
+Schwaemm256-256,ctypes,dec,5023.1,10.4460,4660.5

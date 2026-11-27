@@ -1,0 +1,11 @@
+gcc: gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0
+flags: -O3 -march=native -fPIC -shared
+OK  Ascon-AEAD128 -> /home/ouma/Documents/MyMasterThesis/AV-SecureBench/ascon/libascon_aead128.so
+OK  Xoodyak -> /home/ouma/Documents/MyMasterThesis/AV-SecureBench/Xoodyak/libxoodyak_lwc.so
+OK  Schwaemm256-128 and Schwaemm256-256
+
+Exported symbols (each must list crypto_aead_encrypt and crypto_aead_decrypt):
+libascon_aead128.so: 2 functions
+libxoodyak_lwc.so: 2 functions
+libschwaemm256128.so: 2 functions
+libschwaemm256256.so: 2 functions

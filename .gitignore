@@ -1,0 +1,26 @@
+# data (nuScenes licence: no redistribution)
+data/
+# environments
+venv/
+venv-pq/
+# third-party repositories (versions recorded in BUILD_INFO.txt)
+ascon/ascon-c/
+Xoodyak/external/XKCP/
+Schwaemm/sparkle/
+pq/liboqs/
+pq/liboqs-install/
+Schwaemm/nist_kat/sparkle.zip
+# build outputs
+*.so
+*.o
+# keys and outputs of the first proof-of-concept scripts
+*_key.bin
+*encrypted.bin
+*decrypted.txt
+**/results/*_key.bin
+# private
+terminalCMD/
+# temporary
+__pycache__/
+.pytest_cache/
+*.pyc

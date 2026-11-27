@@ -1,0 +1,38 @@
+{
+ "python": "3.8.10 (default, Mar 18 2025, 20:04:55) \n[GCC 9.4.0]",
+ "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.29",
+ "machine": "x86_64",
+ "runs": 1000,
+ "warmup": 100,
+ "sizes": [
+  16,
+  64,
+  256,
+  1024,
+  4096,
+  16384,
+  65536,
+  149639,
+  262144,
+  694400,
+  1048576,
+  6291456
+ ],
+ "algs": [
+  "AES-128-GCM",
+  "AES-256-GCM",
+  "ChaCha20-Poly1305",
+  "Ascon-AEAD128",
+  "Xoodyak",
+  "Schwaemm256-128",
+  "Schwaemm256-256"
+ ],
+ "seed": 2026,
+ "lib_paths": {
+  "Ascon-AEAD128": "/home/ouma/Documents/MyMasterThesis/AV-SecureBench/ascon/libascon_aead128.so",
+  "Xoodyak": "/home/ouma/Documents/MyMasterThesis/AV-SecureBench/Xoodyak/libxoodyak_lwc.so",
+  "Schwaemm256-128": "/home/ouma/Documents/MyMasterThesis/AV-SecureBench/Schwaemm/libschwaemm256128.so",
+  "Schwaemm256-256": "/home/ouma/Documents/MyMasterThesis/AV-SecureBench/Schwaemm/libschwaemm256256.so"
+ },
+ "start": "2026-11-24 13:32:08"
+}

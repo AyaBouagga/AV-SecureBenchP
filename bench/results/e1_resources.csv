@@ -1,0 +1,8 @@
+alg,source,peak_mem_KB_1MB_payload,so_size_bytes
+AES-128-GCM,cryptography,3964,not comparable (OpenSSL)
+AES-256-GCM,cryptography,3972,not comparable (OpenSSL)
+ChaCha20-Poly1305,cryptography,4136,not comparable (OpenSSL)
+Ascon-AEAD128,ctypes,4288,36216
+Xoodyak,ctypes,4000,26096
+Schwaemm256-128,ctypes,4076,21264
+Schwaemm256-256,ctypes,4144,21264
