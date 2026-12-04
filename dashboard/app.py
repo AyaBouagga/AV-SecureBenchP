@@ -53,6 +53,14 @@ def missing(path):
     st.info("File not found: `%s`. Run the experiment first." % os.path.relpath(path, ROOT))
 
 
+def show(fig, where=st, height=420):
+    """Phone-friendly Plotly chart: fixed height, small margins, legend below, no toolbar."""
+    fig.update_layout(height=height, margin=dict(l=10, r=10, t=40, b=10),
+                      legend=dict(orientation="h", yanchor="top", y=-0.2, x=0))
+    where.plotly_chart(fig, use_container_width=True,
+                       config={"displayModeBar": False, "responsive": True})
+
+
 def size_label(n):
     for u, d in (("MB", 1 << 20), ("KB", 1 << 10)):
         if n >= d and n % d == 0:
@@ -70,11 +78,12 @@ with st.sidebar:
     sel = st.multiselect("Algorithms", ALGS, default=ALGS)
     show_base = st.checkbox("Show baseline (no protection) in E2 and E3", value=True)
 
-tabs = st.tabs(["Correctness", "E1 benchmark", "E2 streaming", "E3 packet loss",
-                "E4 session setup", "E5 security", "Recommendation"])
+SECTIONS = ["Correctness", "E1 benchmark", "E2 streaming", "E3 packet loss",
+            "E4 session setup", "E5 security", "Recommendation"]
+sec = st.selectbox("Section", SECTIONS, index=1)
 
 # ---------------------------------------------------------------- Correctness
-with tabs[0]:
+if sec == SECTIONS[0]:
     p = pick(os.path.join(RES, "correctness_v2.csv"), os.path.join(RES, "correctness.csv")); df = load(p)
     st.caption("File: `%s`" % os.path.relpath(p, ROOT))
     if df is None:
@@ -88,7 +97,7 @@ with tabs[0]:
         st.dataframe(df, use_container_width=True)
 
 # ---------------------------------------------------------------- E1
-with tabs[1]:
+if sec == SECTIONS[1]:
     p = os.path.join(RES, "e1_summary.csv"); s = load(p)
     if s is None:
         missing(p)
@@ -105,7 +114,7 @@ with tabs[1]:
                               metric: {"MB_per_s": "MB/s", "median_ns": "ns", "p99_ns": "ns"}[metric]})
         for x, t in ((149639, "camera"), (694400, "LiDAR")):
             fig.add_vline(x=x, line_dash="dot", line_color="#999", annotation_text=t)
-        st.plotly_chart(fig, use_container_width=True)
+        show(fig)
 
         st.subheader("One payload size")
         sizes = sorted(d["size"].unique())
@@ -129,7 +138,7 @@ with tabs[1]:
             c2.dataframe(r[r["alg"].isin(sel)], use_container_width=True)
 
 # ---------------------------------------------------------------- E2
-with tabs[2]:
+if sec == SECTIONS[2]:
     sessions = [(n, os.path.join(RES, d)) for n, d in (("Session 2 (main results)", "e2_v2"), ("Session 1", "e2"))
                 if os.path.exists(os.path.join(RES, d, "e2_summary.csv"))]
     if not sessions:
@@ -150,8 +159,8 @@ with tabs[2]:
                                      name=a, hovertemplate="%{x:.2f} ms<extra>" + a + "</extra>"))
         fig.add_vline(x=PERIOD[stream], line_dash="dash", annotation_text="deadline %.1f ms" % PERIOD[stream])
         fig.update_layout(xaxis_title="Latency per frame (ms): median to P99", showlegend=False,
-                          yaxis=dict(categoryorder="array", categoryarray=order[::-1]), height=420)
-        st.plotly_chart(fig, use_container_width=True)
+                          yaxis=dict(categoryorder="array", categoryarray=order[::-1]))
+        show(fig)
         cols = ["alg", "frames_sent", "complete_pct", "content_ok_pct", "lat_median_ms", "lat_p95_ms", "lat_p99_ms",
                 "deadline_miss_pct", "protect_median_ms", "protect_p99_ms", "rt_5pct", "rt_10pct", "rt_25pct",
                 "rt_100pct", "cpu_send_pct", "cpu_recv_pct", "rss_send_kb", "rejected_valid_packets"]
@@ -183,16 +192,15 @@ with tabs[2]:
                 both.append(x)
             both = pd.concat(both)
             both = both[both["alg"].isin(keep)]
-            st.plotly_chart(px.bar(both, x="alg", y="deadline_miss_pct", color="session", barmode="group",
-                                   category_orders={"alg": ["none"] + ALGS},
-                                   labels={"deadline_miss_pct": "LiDAR scans missed (%)", "alg": ""}),
-                            use_container_width=True)
+            show(px.bar(both, x="alg", y="deadline_miss_pct", color="session", barmode="group",
+                        category_orders={"alg": ["none"] + ALGS},
+                        labels={"deadline_miss_pct": "LiDAR scans missed (%)", "alg": ""}))
             st.dataframe(both.pivot_table(index="alg", columns="session",
                                           values=["lat_median_ms", "deadline_miss_pct"]).round(2),
                          use_container_width=True)
 
 # ---------------------------------------------------------------- E3
-with tabs[3]:
+if sec == SECTIONS[3]:
     files = sorted(glob.glob(os.path.join(RES, "e3_loss*", "e2_summary.csv")))
     if not files:
         missing(os.path.join(RES, "e3_loss*", "e2_summary.csv"))
@@ -218,7 +226,7 @@ with tabs[3]:
         qq = np.logspace(np.log10(min(q) / 1.5), np.log10(max(q) * 1.2), 100)
         fig.add_trace(go.Scatter(x=qq, y=100 * (1 - qq / 100) ** n, mode="lines", name="expected (1-p)^%d" % n,
                                  line=dict(dash="dash", color="#555")))
-        st.plotly_chart(fig, use_container_width=True)
+        show(fig)
         st.dataframe(d.pivot_table(index="alg", columns="loss_pct", values="complete_pct").round(2),
                      use_container_width=True)
         afiles = sorted(glob.glob(os.path.join(RES, "e3_loss*", "e2_analysis.csv")))
@@ -238,7 +246,7 @@ with tabs[3]:
             st.dataframe(g.round(3), use_container_width=True)
 
 # ---------------------------------------------------------------- E4
-with tabs[4]:
+if sec == SECTIONS[4]:
     st.caption("Files: `%s`" % os.path.relpath(PQ, ROOT))
     hs = load(os.path.join(PQ, "e4_handshake.csv"))
     se = load(pick(os.path.join(PQ, "e4_sessions_model.csv"), os.path.join(PQ, "e4_sessions.csv")))
@@ -254,22 +262,21 @@ with tabs[4]:
                     columns={"critical_path_us": "model_us"}), on="configuration", how="left")
             long = m.melt(id_vars="configuration", var_name="measure", value_name="us")
             c1, c2 = st.columns(2)
-            c1.plotly_chart(px.bar(long, x="configuration", y="us", color="measure", barmode="group", log_y=True,
-                                   labels={"us": "Critical path (us, log)", "configuration": ""},
-                                   title="Model vs executed (median, P99)"), use_container_width=True)
-            c2.plotly_chart(px.bar(hs, x="configuration", y="bytes_exchanged",
-                                   labels={"bytes_exchanged": "Bytes", "configuration": ""},
-                                   title="Bytes exchanged"), use_container_width=True)
+            show(px.bar(long, x="configuration", y="us", color="measure", barmode="group", log_y=True,
+                        labels={"us": "Critical path (us, log)", "configuration": ""},
+                        title="Model vs executed (median, P99)"), c1)
+            show(px.bar(hs, x="configuration", y="bytes_exchanged",
+                        labels={"bytes_exchanged": "Bytes", "configuration": ""},
+                        title="Bytes exchanged"), c2)
         if se is not None:
             with st.expander("Model: sum of the median operation times"):
                 st.dataframe(se, use_container_width=True)
         ops = load(os.path.join(PQ, "e4_ops.csv"))
         if ops is not None:
             st.subheader("Operations")
-            st.plotly_chart(px.bar(ops, x="alg", y="median_us", color="op", barmode="group", log_y=True,
-                                   error_y=ops["p99_us"] - ops["median_us"],
-                                   labels={"median_us": "Median (us, log), bar = P99", "alg": ""}),
-                            use_container_width=True)
+            show(px.bar(ops, x="alg", y="median_us", color="op", barmode="group", log_y=True,
+                        error_y=ops["p99_us"] - ops["median_us"],
+                        labels={"median_us": "Median (us, log), bar = P99", "alg": ""}))
         am = load(os.path.join(PQ, "e4_amortisation.csv"))
         if am is not None:
             st.subheader("Setup share of a session of N frames")
@@ -277,13 +284,12 @@ with tabs[4]:
             aead = c1.selectbox("AEAD", sorted(am["aead"].unique()))
             frame = c2.selectbox("Frame", sorted(am["frame"].unique()))
             d = am[(am["aead"] == aead) & (am["frame"] == frame)]
-            st.plotly_chart(px.line(d, x="frames_N", y="setup_share_pct", color="configuration", markers=True,
-                                    log_x=True, labels={"frames_N": "Frames per session (log)",
-                                                        "setup_share_pct": "Setup share (%)"}),
-                            use_container_width=True)
+            show(px.line(d, x="frames_N", y="setup_share_pct", color="configuration", markers=True,
+                         log_x=True, labels={"frames_N": "Frames per session (log)",
+                                             "setup_share_pct": "Setup share (%)"}))
 
 # ---------------------------------------------------------------- E5
-with tabs[5]:
+if sec == SECTIONS[5]:
     v2 = os.path.join(RES, "e5_v2", "e5_results.csv")
     files = [v2] if os.path.exists(v2) else [f for f in (os.path.join(RES, "e5", "e5_results.csv"),
                                                           os.path.join(RES, "e5_lightweight", "e5_results.csv"))
@@ -300,7 +306,7 @@ with tabs[5]:
             st.dataframe(e5, use_container_width=True)
 
 # ---------------------------------------------------------------- Recommendation
-with tabs[6]:
+if sec == SECTIONS[6]:
     st.caption("From Chapter 4, Section 4.8. Valid for a laptop CPU with AES instructions and software protection.")
     reco = pd.DataFrame([
         ["Short control messages (up to 1 KB)", "Any with a 16-byte tag, AES-128-GCM first", "Schwaemm256-256",
